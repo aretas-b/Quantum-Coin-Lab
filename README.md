@@ -1,5 +1,7 @@
 # Quantum Coin Lab
 
+[![Launch Live Simulator](https://img.shields.io/badge/Launch-Live%20Simulator-blue?style=for-the-badge)](YOUR_STREAMLIT_URL)
+
 Quantum Coin Lab is an interactive Python project that introduces single-qubit circuits and explores how readout errors affect measurement results. The simulator runs on a classical computer rather than quantum hardware.
 
 ## How to run it
