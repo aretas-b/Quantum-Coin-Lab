@@ -89,3 +89,26 @@ The results come from one circuit, one calibration split and two readout error s
 ## Further exploration
 
 Readers interested in extending the experiment can compare other circuits, error rates, and calibration splits. `LEARNING_LOG.md` provides an optional template for documenting experiments and observations.
+
+## Exploring Relative Phase
+
+This experiment explores how a Hadamard gate can distinguish between quantum states with identical initial measurement probabilities but different relative phases.
+
+The two initial states are:
+
+- State A: 0.8|0⟩ + 0.6|1⟩
+- State B: 0.8|0⟩ − 0.6|1⟩
+
+Both states initially have a 36% probability of measuring 1. After applying a Hadamard gate, their theoretical probabilities become 2% and 98%.
+
+The experiment compares theoretical and simulated probabilities using 100, 1,000, and 10,000 shots.
+
+![Relative phase experiment](results/phase_experiment.png)
+
+[View experimental data and calculations](results/phase_results.xlsx)
+
+To run the experiment:
+
+```bash
+python3 phase_experiment.py
+```
