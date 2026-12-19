@@ -14,6 +14,6 @@
 
 - Nation, P. D., et al. (2021). [Scalable mitigation of measurement errors on quantum computers](https://doi.org/10.1103/PRXQuantum.2.040326). PRX Quantum, 2, 040326.
 
-### Educational Resources
+### Additional Educational Resources
 
 - IBM Quantum Learning. [Basics of Quantum Information: Single Systems](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/single-systems/quantum-information).
