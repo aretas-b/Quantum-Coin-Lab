@@ -37,3 +37,6 @@ if st.checkbox("Show calibration experiment"):
         st.write("The experiment compares raw measurements with measurements corrected using calibration.")
     else:
         st.info("Run python quantum_lab.py to generate the experiment graph first.")
+
+from phase_dashboard import show_phase_experiment
+show_phase_experiment()
