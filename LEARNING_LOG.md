@@ -26,3 +26,12 @@ An optional record for readers exploring the simulator or repeating its experime
 - Test method: Compared measurement probabilities before and after applying a Hadamard gate.
 - Observations: Quantum states with identical initial measurement probabilities can produce different results after applying a Hadamard gate because of their relative phase.
 - Follow-up questions: How would measurement errors affect our ability to distinguish between these states?
+
+## Calibration Budget Optimization
+
+- Date: December 30, 2026
+- Circuit or experiment: H-T-H circuit with varying calibration allocations.
+- Changes or concepts explored: My original experiment reserved 25% of measurements for calibration, but I had not investigated whether that allocation was optimal. This experiment explores how dividing a fixed measurement budget between calibration and experimentation affects accuracy.
+- Test method: Compared eleven calibration allocations ranging from 0% to 90%, using budgets of 100 and 2,000 measurements and a simulated 15% readout error rate. Each configuration was repeated 10,000 times using reproducible random seeds.
+- Observations: Allocating 50% of measurements to calibration produced the lowest average error among the configurations tested for both budgets. At 2,000 measurements, average absolute error decreased from 2.60 percentage points at 25% calibration to 2.20 at 50%. Increasing the allocation further gradually reduced accuracy because fewer measurements remained for the experiment itself.
+- Follow-up questions: Would the same allocation perform best under different error rates? How would asymmetric measurement errors or different quantum circuits affect the optimal allocation?
