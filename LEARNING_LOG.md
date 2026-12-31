@@ -35,3 +35,12 @@ An optional record for readers exploring the simulator or repeating its experime
 - Test method: Compared eleven calibration allocations ranging from 0% to 90%, using budgets of 100 and 2,000 measurements and a simulated 15% readout error rate. Each configuration was repeated 10,000 times using reproducible random seeds.
 - Observations: Allocating 50% of measurements to calibration produced the lowest average error among the configurations tested for both budgets. At 2,000 measurements, average absolute error decreased from 2.60 percentage points at 25% calibration to 2.20 at 50%. Increasing the allocation further gradually reduced accuracy because fewer measurements remained for the experiment itself.
 - Follow-up questions: Would the same allocation perform best under different error rates? How would asymmetric measurement errors or different quantum circuits affect the optimal allocation?
+
+## Improving Research Communication
+
+- Date: December 31, 2026
+- Circuit or experiment: Quantum Coin Lab documentation and experimental results.
+- Changes or concepts explored: Reorganized the README to make my research questions, methodology, and findings easier to understand for readers unfamiliar with quantum computing.
+- Test method: Compared the summarized findings against the original experimental data and reviewed the organization of graphs, supporting files, and instructions.
+- Observations: Presenting the results side by side made the difference between the two measurement budgets much clearer. I also realized how important it is to distinguish the findings of my original experiment from those of subsequent investigations.
+- Follow-up questions: Could an interactive graph help readers understand how changing the calibration allocation affects accuracy across different measurement budgets?
